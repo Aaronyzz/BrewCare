@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .input { @apply w-full rounded-lg border-sand-200 bg-white text-sm shadow-sm focus:border-caramel-600 focus:ring-caramel-600; }
+  .btn-primary { @apply inline-flex items-center justify-center rounded-lg bg-caramel-600 px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-caramel-700; }
+  .btn-secondary { @apply inline-flex items-center justify-center rounded-lg border border-sand-200 bg-white px-4 py-2 text-sm font-semibold text-espresso-800 shadow-sm hover:bg-sand-100; }
+  .btn-danger { @apply inline-flex items-center justify-center rounded-lg border border-red-200 bg-white px-4 py-2 text-sm font-semibold text-red-700 hover:bg-red-50; }
+  .link { @apply text-caramel-700 hover:underline; }
+  .table { @apply w-full text-sm; }
+  .table :where(thead th) { @apply bg-sand-50 px-4 py-2.5 text-left text-xs font-semibold uppercase tracking-wide text-espresso-600 border-b border-sand-200; }
+  .table :where(tbody td) { @apply px-4 py-3 border-b border-sand-100 align-middle; }
+  .table tbody tr:last-child td { @apply border-b-0; }
+  .table tbody tr:hover td { @apply bg-sand-50/60; }
+}
